@@ -167,7 +167,7 @@
     }
   </style>
 </head>
-<body class="light">
+<body>
 
 <div class="toolbar">
   <input type="text" id="search" placeholder="Search…" autocomplete="off" />
@@ -180,60 +180,60 @@
 
 <script>
 const data = [
-  { title: "01. Arrays & Matrix", topics: [
-    {name:"Array Traversal"},{name:"Prefix Sum"},{name:"Difference Array"},{name:"Two Pointers"},
-    {name:"Sliding Window", sub:["Fixed Window","Variable Window","Frequency-Based Window","Two-Pointer Window"]},
-    {name:"Kadane's Algorithm"},{name:"Sorting"},
-    {name:"Binary Search", sub:["Standard Binary Search","Binary Search on Answer"]},
-    {name:"Matrix Problems"},{name:"Coordinate Compression"},{name:"Meet in the Middle"}
-  ]},
-  { title: "02. Strings", topics: [
-    {name:"String Manipulation"},{name:"Hashing"},{name:"KMP"},{name:"Z Algorithm"},
-    {name:"Rabin-Karp"},{name:"Trie"},{name:"Rolling Hash"},
-    {name:"Suffix Array"},{name:"Suffix Automaton"},{name:"Aho-Corasick"},{name:"Manacher's Algorithm"}
-  ]},
-  { title: "03. Linked List", topics: [
-    {name:"Singly Linked List"},{name:"Doubly Linked List"},{name:"Fast & Slow Pointers"},
-    {name:"Cycle Detection"},{name:"Reverse Linked List"},{name:"Linked List Merging"}
-  ]},
-  { title: "04. Stack & Queue", topics: [
-    {name:"Stack", sub:["Monotonic Stack","Next Greater Element","Expression Problems"]},
-    {name:"Queue"},{name:"Deque"},{name:"Monotonic Queue"},{name:"Priority Queue / Heap"}
-  ]},
-  { title: "05. Hashing", topics: [
-    {name:"HashMap"},{name:"HashSet"},{name:"Frequency Counting"},{name:"Prefix Hashing"},{name:"Rolling Hash"}
-  ]},
-  { title: "06. Heap", topics: [
-    {name:"Min Heap"},{name:"Max Heap"},{name:"Priority Queue"},
-    {name:"K Largest / K Smallest"},{name:"Top K Problems"},
-    {name:"Merge K Sorted Lists"},{name:"Two Heap Technique"}
-  ]},
-  { title: "07. Trees", topics: [
-    {name:"Binary Tree", sub:["DFS","BFS / Level Order","Tree Diameter","Tree DP"]},
-    {name:"BST", sub:["Search","Insert","Delete"]},
-    {name:"LCA"},{name:"Binary Lifting"},{name:"Euler Tour"},
-    {name:"Subtree Queries"},{name:"Rerooting DP"},{name:"Heavy-Light Decomposition"},{name:"Advanced Tree Techniques"}
-  ]},
-  { title: "08. Graphs", topics: [
+  { title: "01. Graphs", topics: [
     {name:"Graph Representation"},{name:"DFS"},{name:"BFS"},{name:"Multi-Source BFS"},
     {name:"Topological Sort"},
     {name:"Shortest Path", sub:["Dijkstra","Bellman-Ford","Floyd-Warshall"]},
     {name:"MST", sub:["Kruskal","Prim"]},
     {name:"DSU / Union Find"},{name:"SCC"},{name:"Graph DP"}
   ]},
-  { title: "09. Advanced Graph", topics: [
+  { title: "02. Dynamic Programming", topics: [
+    {name:"1D DP"},{name:"2D DP"},{name:"Knapsack DP"},{name:"LIS"},
+    {name:"Bitmask DP"},{name:"Digit DP"},{name:"Interval DP"},
+    {name:"Tree DP"},{name:"Graph DP"},{name:"DP Optimization"}
+  ]},
+  { title: "03. Trees", topics: [
+    {name:"Binary Tree", sub:["DFS","BFS / Level Order","Tree Diameter","Tree DP"]},
+    {name:"BST", sub:["Search","Insert","Delete"]},
+    {name:"LCA"},{name:"Binary Lifting"},{name:"Euler Tour"},
+    {name:"Subtree Queries"},{name:"Rerooting DP"},{name:"Heavy-Light Decomposition"},{name:"Advanced Tree Techniques"}
+  ]},
+  { title: "04. Arrays & Matrix", topics: [
+    {name:"Array Traversal"},{name:"Prefix Sum"},{name:"Difference Array"},{name:"Two Pointers"},
+    {name:"Sliding Window", sub:["Fixed Window","Variable Window","Frequency-Based Window","Two-Pointer Window"]},
+    {name:"Kadane's Algorithm"},{name:"Sorting"},
+    {name:"Binary Search", sub:["Standard Binary Search","Binary Search on Answer"]},
+    {name:"Matrix Problems"},{name:"Coordinate Compression"},{name:"Meet in the Middle"}
+  ]},
+  { title: "05. Strings", topics: [
+    {name:"String Manipulation"},{name:"Hashing"},{name:"KMP"},{name:"Z Algorithm"},
+    {name:"Rabin-Karp"},{name:"Trie"},{name:"Rolling Hash"},
+    {name:"Suffix Array"},{name:"Suffix Automaton"},{name:"Aho-Corasick"},{name:"Manacher's Algorithm"}
+  ]},
+  { title: "06. Linked List", topics: [
+    {name:"Singly Linked List"},{name:"Doubly Linked List"},{name:"Fast & Slow Pointers"},
+    {name:"Cycle Detection"},{name:"Reverse Linked List"},{name:"Linked List Merging"}
+  ]},
+  { title: "07. Stack & Queue", topics: [
+    {name:"Stack", sub:["Monotonic Stack","Next Greater Element","Expression Problems"]},
+    {name:"Queue"},{name:"Deque"},{name:"Monotonic Queue"},{name:"Priority Queue / Heap"}
+  ]},
+  { title: "08. Hashing", topics: [
+    {name:"HashMap"},{name:"HashSet"},{name:"Frequency Counting"},{name:"Prefix Hashing"},{name:"Rolling Hash"}
+  ]},
+  { title: "09. Heap", topics: [
+    {name:"Min Heap"},{name:"Max Heap"},{name:"Priority Queue"},
+    {name:"K Largest / K Smallest"},{name:"Top K Problems"},
+    {name:"Merge K Sorted Lists"},{name:"Two Heap Technique"}
+  ]},
+  { title: "10. Advanced Graph", topics: [
     {name:"Network Flow"},{name:"Dinic's Algorithm"},{name:"Min-Cost Max-Flow"},
     {name:"Bipartite Matching"},{name:"Euler Path / Circuit"},
     {name:"Centroid Decomposition"},{name:"DSU on Tree"},{name:"SCC Applications"}
   ]},
-  { title: "10. Greedy", topics: [
+  { title: "11. Greedy", topics: [
     {name:"Greedy Choice"},{name:"Interval Greedy"},{name:"Sorting + Greedy"},
     {name:"Heap + Greedy"},{name:"Activity Selection"},{name:"Construction + Greedy"}
-  ]},
-  { title: "11. Dynamic Programming", topics: [
-    {name:"1D DP"},{name:"2D DP"},{name:"Knapsack DP"},{name:"LIS"},
-    {name:"Bitmask DP"},{name:"Digit DP"},{name:"Interval DP"},
-    {name:"Tree DP"},{name:"Graph DP"},{name:"DP Optimization"}
   ]},
   { title: "12. Backtracking", topics: [
     {name:"Subsets"},{name:"Permutations"},{name:"Combinations"},
@@ -475,7 +475,7 @@ document.getElementById('theme-btn').addEventListener('click', () => {
 });
 
 // set initial button label to match default light mode
-document.getElementById('theme-btn').textContent = 'Dark';
+document.getElementById('theme-btn').textContent = 'Light';
 
 window.addEventListener('resize', render);
 render();
